@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-02 04:19",
+  "updated_at": "2026-12-02 08:06",
   "trading": true,
   "caliber": "intraday_realtime",
-  "score": 41.9,
+  "score": 43.9,
   "position_pct": 60,
   "position_label": "震荡灵活",
   "verdict": "高抛低吸",
@@ -20,8 +20,8 @@
       "label": "偏弱"
     },
     "fund": {
-      "score": 55,
-      "label": "中性"
+      "score": 65.1,
+      "label": "偏强"
     },
     "trend": {
       "score": 68.2,
@@ -56,7 +56,7 @@
     {
       "name": "有色金属",
       "zdf": 1.2640978806065,
-      "zljlr": null
+      "zljlr": 18.11
     },
     {
       "name": "电力行业",
@@ -194,7 +194,7 @@
   "source": "新浪/腾讯公开接口 (GitHub Actions)",
   "volume_detail": {
     "累计成交额_亿": 19170.4,
-    "当前时点": "04:19",
+    "当前时点": "08:06",
     "预期累计占比": "100.0%",
     "预期累计额_亿": 15000.0,
     "量能节奏_pace": 1.28,
@@ -209,7 +209,7 @@
     },
     "volume": {
       "数据源": "新浪两市累计成交额(实时累加)",
-      "时段口径": "当前时点累计成交额 ÷ 该时点预期累计占比（04:19 时点预期占比 100.0%）",
+      "时段口径": "当前时点累计成交额 ÷ 该时点预期累计占比（08:06 时点预期占比 100.0%）",
       "说明": "用盘中时点匹配的累计占比归一化，解决上午被全天阈值压低的问题"
     },
     "sector": {
@@ -320,6 +320,68 @@
     "total": 79,
     "calc_note": "连板天数由腾讯日K从最新往回连续涨停计数(阈值:北交所30/双创20/ST5/主板10)；题材与行业需东方财富涨停池(当前限流)暂未补充，故仅输出可验证的连板高度与天数"
   },
+  "sector_fund_top": [
+    {
+      "name": "有色金属",
+      "zdf": 1.53,
+      "net_inflow_yi": 18.11,
+      "net_inflow_pct": 2.05
+    },
+    {
+      "name": "小金属",
+      "zdf": 3.12,
+      "net_inflow_yi": 12.67,
+      "net_inflow_pct": 4.09
+    },
+    {
+      "name": "稀土",
+      "zdf": 10.0,
+      "net_inflow_yi": 11.83,
+      "net_inflow_pct": 13.35
+    },
+    {
+      "name": "被动元件",
+      "zdf": -1.1,
+      "net_inflow_yi": 9.87,
+      "net_inflow_pct": 4.23
+    },
+    {
+      "name": "房地产",
+      "zdf": 0.94,
+      "net_inflow_yi": 6.6,
+      "net_inflow_pct": 4.06
+    },
+    {
+      "name": "房地产开发",
+      "zdf": 0.48,
+      "net_inflow_yi": 5.65,
+      "net_inflow_pct": 4.22
+    },
+    {
+      "name": "金属新材料",
+      "zdf": 3.7,
+      "net_inflow_yi": 5.55,
+      "net_inflow_pct": 4.29
+    },
+    {
+      "name": "磁性材料",
+      "zdf": 8.78,
+      "net_inflow_yi": 5.18,
+      "net_inflow_pct": 6.74
+    },
+    {
+      "name": "住宅开发",
+      "zdf": 0.43,
+      "net_inflow_yi": 4.79,
+      "net_inflow_pct": 4.61
+    },
+    {
+      "name": "食品饮料",
+      "zdf": -0.12,
+      "net_inflow_yi": 3.91,
+      "net_inflow_pct": 1.12
+    }
+  ],
   "temperature_history": [
     {
       "time": "02:36",
@@ -329,6 +391,11 @@
     {
       "time": "04:19",
       "score": 41.9,
+      "position": 60
+    },
+    {
+      "time": "08:06",
+      "score": 43.9,
       "position": 60
     }
   ]
