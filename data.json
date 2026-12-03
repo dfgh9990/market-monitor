@@ -1,182 +1,182 @@
 {
-  "updated_at": "2026-12-03 07:52",
+  "updated_at": "2026-12-03 09:28",
   "trading": true,
   "caliber": "intraday_realtime",
-  "score": 79.2,
-  "position_pct": 80,
-  "position_label": "偏强操作",
-  "verdict": "顺势加码",
+  "score": 33.8,
+  "position_pct": 30,
+  "position_label": "偏弱防守",
+  "verdict": "只卖不买",
   "dimensions": {
     "breadth": {
-      "score": 86.8,
-      "label": "正常"
+      "score": 38.3,
+      "label": "偏弱"
     },
     "volume": {
-      "score": 75.5,
-      "label": "偏强"
+      "score": 0,
+      "label": "极弱"
     },
     "sector": {
-      "score": 61.9,
-      "label": "偏强"
+      "score": 26.0,
+      "label": "偏弱"
     },
     "fund": {
-      "score": 95.4,
-      "label": "强势"
+      "score": 45.8,
+      "label": "中性"
     },
     "trend": {
-      "score": 70.0,
+      "score": 70.3,
       "label": "偏强"
     },
     "sentiment": {
-      "score": 76.7,
-      "label": "🚀 涨停潮，情绪高涨"
+      "score": 28.7,
+      "label": "⚠️ 结构性偏热，但市场普跌（涨股比28%）"
     }
   },
   "indices": [
     {
       "name": "上证指数",
       "code": "000001",
-      "close": 3667.76,
-      "chg_pct": 0.4
+      "close": 3657.99,
+      "chg_pct": -0.27
     },
     {
       "name": "深证成指",
       "code": "399001",
-      "close": 11062.43,
-      "chg_pct": 0.55
+      "close": 11010.16,
+      "chg_pct": -0.47
     },
     {
       "name": "创业板指",
       "code": "399006",
-      "close": 2484.3,
-      "chg_pct": 0.62
+      "close": 2464.46,
+      "chg_pct": -0.8
     }
   ],
   "sectors_top": [
     {
-      "name": "电子信息",
-      "zdf": 3.5401055087688,
+      "name": "化工行业",
+      "zdf": 0.92929889298893,
       "zljlr": null
     },
     {
-      "name": "次新股",
-      "zdf": 3.4133585118742,
+      "name": "纺织行业",
+      "zdf": 0.80058224163028,
       "zljlr": null
     },
     {
-      "name": "玻璃行业",
-      "zdf": 2.3070707070707,
+      "name": "农药化肥",
+      "zdf": 0.61521688342029,
       "zljlr": null
     },
     {
-      "name": "物资外贸",
-      "zdf": 2.2744503411676,
+      "name": "煤炭行业",
+      "zdf": 0.44055173860597,
       "zljlr": null
     },
     {
-      "name": "开发区",
-      "zdf": 2.1826093059162,
+      "name": "环保行业",
+      "zdf": 0.26346377373111,
       "zljlr": null
     }
   ],
   "sectors_rank": [
     {
-      "name": "电子信息",
-      "zdf": 3.5401055087688,
-      "leader": "创意信息",
-      "leader_zdf": 20.033,
-      "stock_count": 247.0,
-      "amount": 11586519079.0
+      "name": "化工行业",
+      "zdf": 0.92929889298893,
+      "leader": "沈阳化工",
+      "leader_zdf": 10.069,
+      "stock_count": 150.0,
+      "amount": 58519986.0
     },
     {
-      "name": "次新股",
-      "zdf": 3.4133585118742,
-      "leader": "燧原科技",
-      "leader_zdf": 20.0,
-      "stock_count": 155.0,
-      "amount": 933679793.0
+      "name": "纺织行业",
+      "zdf": 0.80058224163028,
+      "leader": "常山北明",
+      "leader_zdf": 9.985,
+      "stock_count": 42.0,
+      "amount": 70565092.0
     },
     {
-      "name": "玻璃行业",
-      "zdf": 2.3070707070707,
-      "leader": "再升科技",
-      "leader_zdf": 3.776,
-      "stock_count": 19.0,
-      "amount": 541604620.0
+      "name": "农药化肥",
+      "zdf": 0.61521688342029,
+      "leader": "六国化工",
+      "leader_zdf": 4.85,
+      "stock_count": 46.0,
+      "amount": 17403268.0
+    },
+    {
+      "name": "煤炭行业",
+      "zdf": 0.44055173860597,
+      "leader": "神州数码",
+      "leader_zdf": 7.26,
+      "stock_count": 41.0,
+      "amount": 17252230.0
+    },
+    {
+      "name": "环保行业",
+      "zdf": 0.26346377373111,
+      "leader": "凯美特气",
+      "leader_zdf": 3.755,
+      "stock_count": 27.0,
+      "amount": 18100900.0
     },
     {
       "name": "物资外贸",
-      "zdf": 2.2744503411676,
-      "leader": "汇通能源",
-      "leader_zdf": 10.0,
+      "zdf": 0.20890895612912,
+      "leader": "中化国际",
+      "leader_zdf": 7.125,
       "stock_count": 21.0,
-      "amount": 280156569.0
+      "amount": 8106600.0
     },
     {
-      "name": "开发区",
-      "zdf": 2.1826093059162,
-      "leader": "高新发展",
-      "leader_zdf": 6.632,
-      "stock_count": 10.0,
-      "amount": 108896825.0
+      "name": "化纤行业",
+      "zdf": 0.18811552506363,
+      "leader": "泰和新材",
+      "leader_zdf": 1.76,
+      "stock_count": 26.0,
+      "amount": 4253800.0
     },
     {
-      "name": "仪器仪表",
-      "zdf": 2.0790442775539,
-      "leader": "证通电子",
-      "leader_zdf": 10.011,
-      "stock_count": 48.0,
-      "amount": 1435821155.0
+      "name": "供水供气",
+      "zdf": 0.12259194395797,
+      "leader": "滨海能源",
+      "leader_zdf": 0.832,
+      "stock_count": 25.0,
+      "amount": 1041000.0
     },
     {
-      "name": "纺织机械",
-      "zdf": 1.9405940594059,
-      "leader": "三联虹普",
-      "leader_zdf": 8.889,
-      "stock_count": 8.0,
-      "amount": 120005027.0
-    },
-    {
-      "name": "电子器件",
-      "zdf": 1.6747100654153,
-      "leader": "航宇微",
-      "leader_zdf": 15.288,
-      "stock_count": 152.0,
-      "amount": 7229458263.0
-    },
-    {
-      "name": "塑料制品",
-      "zdf": 1.6047493158944,
-      "leader": "双星新材",
-      "leader_zdf": 5.306,
+      "name": "综合行业",
+      "zdf": 0.10118043844857,
+      "leader": "大晟文化",
+      "leader_zdf": 2.236,
       "stock_count": 33.0,
-      "amount": 854529983.0
+      "amount": 5582800.0
     },
     {
-      "name": "陶瓷行业",
-      "zdf": 1.4416954702565,
-      "leader": "松发股份",
-      "leader_zdf": 1.726,
-      "stock_count": 8.0,
-      "amount": 52553343.0
+      "name": "房地产",
+      "zdf": 0.066884661117717,
+      "leader": "荣丰控股",
+      "leader_zdf": 6.953,
+      "stock_count": 123.0,
+      "amount": 49852958.0
     }
   ],
   "diagnostics": [
-    "主线集中于电子信息（3.54%），注意板块轮动风险",
-    "普涨格局（涨股比68%），情绪高涨"
+    "量能节奏为预期的1%，盘中缩量，反弹持续性存疑",
+    "主线集中于化工行业（0.93%），注意板块轮动风险"
   ],
   "breadth_detail": {
-    "up": 3803,
-    "down": 1597,
-    "flat": 181,
-    "total": 5581,
-    "limit_up": 96,
-    "limit_down": 6,
-    "上涨比例": "68.1%",
+    "up": 1586,
+    "down": 3137,
+    "flat": 859,
+    "total": 5582,
+    "limit_up": 14,
+    "limit_down": 0,
+    "上涨比例": "28.4%",
     "涨跌停比": null,
     "市场状态": "正常",
-    "计分模型": "反身性冷却(抛物线)",
-    "情绪定性": "🚀 涨停潮，情绪高涨",
+    "计分模型": "反身性冷却(非对称)",
+    "情绪定性": "⚠️ 结构性偏热，但市场普跌（涨股比28%）",
     "overheat": false
   },
   "breadth_realtime": true,
@@ -189,16 +189,16 @@
     "corrected_score": null,
     "message": "",
     "note": "",
-    "up_ratio": 68.1
+    "up_ratio": 28.4
   },
   "source": "新浪/腾讯公开接口 (GitHub Actions)",
   "volume_detail": {
-    "累计成交额_亿": 18345.5,
-    "当前时点": "07:52",
+    "累计成交额_亿": 170.7,
+    "当前时点": "09:28",
     "预期累计占比": "100.0%",
     "预期累计额_亿": 15000.0,
-    "量能节奏_pace": 1.22,
-    "量价配合": "普涨放量 ×1.15",
+    "量能节奏_pace": 0.01,
+    "量价配合": "普跌放量 ×0.45",
     "基准日成交额_亿": 15000.0
   },
   "methodology": {
@@ -209,7 +209,7 @@
     },
     "volume": {
       "数据源": "新浪两市累计成交额(实时累加)",
-      "时段口径": "当前时点累计成交额 ÷ 该时点预期累计占比（07:52 时点预期占比 100.0%）",
+      "时段口径": "当前时点累计成交额 ÷ 该时点预期累计占比（09:28 时点预期占比 100.0%）",
       "说明": "用盘中时点匹配的累计占比归一化，解决上午被全天阈值压低的问题"
     },
     "sector": {
@@ -236,150 +236,150 @@
   "range_warning": {
     "available": true,
     "index_name": "上证指数",
-    "current": 3667.76,
-    "current_high": 3682.58,
+    "current": 3657.99,
+    "current_high": 3657.99,
     "short": {
       "available": true,
       "window_days": 33,
       "support": 3455.04,
-      "resistance": 3750.77,
-      "position_pct": 71.9,
+      "resistance": 3743.8,
+      "position_pct": 70.3,
       "zone": "mid",
       "signal": "none",
       "chip": "观望",
       "signal_text": "指数处于区间中部，方向不明；建议持仓观望，等待向上突破或向下回踩确认。",
       "breakout": false,
       "failed_breakout": false,
-      "vol_ratio": 1.0,
-      "note": "区间基于近33个交易日的高低(下沿3455.04~上沿3750.77)；接近上/下沿±5%触发预警；有效突破需收盘站稳上沿上方1%"
+      "vol_ratio": 0.01,
+      "note": "区间基于近33个交易日的高低(下沿3455.04~上沿3743.8)；接近上/下沿±5%触发预警；有效突破需收盘站稳上沿上方1%"
     },
     "medium": {
       "available": true,
       "window_days": 99,
       "support": 3455.04,
       "resistance": 4074.83,
-      "position_pct": 34.3,
+      "position_pct": 32.7,
       "zone": "mid",
       "signal": "none",
       "chip": "观望",
       "signal_text": "指数处于区间中部，方向不明；建议持仓观望，等待向上突破或向下回踩确认。",
       "breakout": false,
       "failed_breakout": false,
-      "vol_ratio": 0.94,
+      "vol_ratio": 0.01,
       "note": "区间基于近99个交易日的高低(下沿3455.04~上沿4074.83)；接近上/下沿±5%触发预警；有效突破需收盘站稳上沿上方1%"
     },
     "summary_signal": "none",
     "summary_chip": "观望",
-    "summary_text": "短线位于区间72%、中线位于区间34%，均未触发预警；市场处震荡格局、方向不明，建议持仓观望，等待向上突破或向下回踩确认。"
+    "summary_text": "短线位于区间70%、中线位于区间33%，均未触发预警；市场处震荡格局、方向不明，建议持仓观望，等待向上突破或向下回踩确认。"
   },
   "limitup": {
     "highest": {
-      "code": "002197",
-      "name": "证通电子",
+      "code": "000158",
+      "name": "常山北明",
       "consecutive_days": 6,
-      "chg": 10.01,
-      "price": 10.33
+      "chg": 9.98,
+      "price": 22.36
     },
     "top5": [
       {
-        "code": "002197",
-        "name": "证通电子",
-        "chg": 10.01,
-        "consecutive_days": 6,
-        "price": 10.33
-      },
-      {
         "code": "000158",
         "name": "常山北明",
+        "chg": 9.98,
+        "consecutive_days": 6,
+        "price": 22.36
+      },
+      {
+        "code": "603206",
+        "name": "嘉环科技",
         "chg": 10.01,
-        "consecutive_days": 5,
-        "price": 20.33
+        "consecutive_days": 2,
+        "price": 18.47
       },
       {
-        "code": "002261",
-        "name": "拓维信息",
+        "code": "003007",
+        "name": "直真科技",
         "chg": 10.0,
-        "consecutive_days": 5,
-        "price": 30.7
+        "consecutive_days": 2,
+        "price": 40.7
       },
       {
-        "code": "002281",
-        "name": "光迅科技",
-        "chg": 10.0,
-        "consecutive_days": 4,
-        "price": 115.87
+        "code": "000903",
+        "name": "ST云动",
+        "chg": 10.13,
+        "consecutive_days": 1,
+        "price": 1.63
       },
       {
-        "code": "603608",
-        "name": "天创股份",
-        "chg": 9.99,
-        "consecutive_days": 4,
-        "price": 19.7
+        "code": "000698",
+        "name": "沈阳化工",
+        "chg": 10.07,
+        "consecutive_days": 1,
+        "price": 4.81
       }
     ],
-    "total": 93,
+    "total": 13,
     "calc_note": "连板天数由腾讯日K从最新往回连续涨停计数(阈值:北交所30/双创20/ST5/主板10)；题材与行业需东方财富涨停池(当前限流)暂未补充，故仅输出可验证的连板高度与天数"
   },
   "sector_fund_top": [
     {
-      "name": "计算机",
-      "zdf": 4.12,
-      "net_inflow_yi": 52.78,
-      "net_inflow_pct": 3.16
+      "name": "综合Ⅲ",
+      "zdf": -0.04,
+      "net_inflow_yi": null,
+      "net_inflow_pct": null
     },
     {
-      "name": "电子",
-      "zdf": 2.61,
-      "net_inflow_yi": 35.36,
-      "net_inflow_pct": 0.68
+      "name": "稀土",
+      "zdf": -2.13,
+      "net_inflow_yi": null,
+      "net_inflow_pct": null
     },
     {
-      "name": "IT服务Ⅲ",
-      "zdf": 4.75,
-      "net_inflow_yi": 34.53,
-      "net_inflow_pct": 4.75
+      "name": "钨",
+      "zdf": -1.43,
+      "net_inflow_yi": null,
+      "net_inflow_pct": null
     },
     {
-      "name": "IT服务Ⅱ",
-      "zdf": 4.75,
-      "net_inflow_yi": 34.53,
-      "net_inflow_pct": 4.75
+      "name": "其他小金属",
+      "zdf": -0.23,
+      "net_inflow_yi": null,
+      "net_inflow_pct": null
     },
     {
-      "name": "机械设备",
-      "zdf": 1.6,
-      "net_inflow_yi": 31.59,
-      "net_inflow_pct": 2.07
+      "name": "钼",
+      "zdf": 0.13,
+      "net_inflow_yi": null,
+      "net_inflow_pct": null
     },
     {
-      "name": "软件开发",
-      "zdf": 4.03,
-      "net_inflow_yi": 19.93,
-      "net_inflow_pct": 3.24
+      "name": "镍",
+      "zdf": -0.5,
+      "net_inflow_yi": null,
+      "net_inflow_pct": null
     },
     {
-      "name": "半导体",
-      "zdf": 2.95,
-      "net_inflow_yi": 18.63,
-      "net_inflow_pct": 0.69
+      "name": "锂",
+      "zdf": 0.37,
+      "net_inflow_yi": null,
+      "net_inflow_pct": null
     },
     {
-      "name": "自动化设备",
-      "zdf": 2.03,
-      "net_inflow_yi": 17.4,
-      "net_inflow_pct": 4.08
+      "name": "钴",
+      "zdf": -1.38,
+      "net_inflow_yi": null,
+      "net_inflow_pct": null
     },
     {
-      "name": "半导体设备",
-      "zdf": 3.8,
-      "net_inflow_yi": 15.42,
-      "net_inflow_pct": 3.12
+      "name": "其他金属新材料",
+      "zdf": -0.38,
+      "net_inflow_yi": null,
+      "net_inflow_pct": null
     },
     {
-      "name": "印制电路板",
-      "zdf": 4.08,
-      "net_inflow_yi": 15.33,
-      "net_inflow_pct": 1.57
+      "name": "磁性材料",
+      "zdf": -1.75,
+      "net_inflow_yi": null,
+      "net_inflow_pct": null
     }
   ],
   "temperature_history": [
@@ -387,6 +387,11 @@
       "time": "07:52",
       "score": 79.2,
       "position": 80
+    },
+    {
+      "time": "09:28",
+      "score": 33.8,
+      "position": 30
     }
   ]
 }
