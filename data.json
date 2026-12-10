@@ -1,187 +1,187 @@
 {
-  "updated_at": "2026-12-10 05:52",
+  "updated_at": "2026-12-11 00:22",
   "trading": true,
   "caliber": "intraday_realtime",
-  "score": 35.7,
-  "position_pct": 30,
-  "position_label": "偏弱防守",
-  "verdict": "只卖不买",
+  "score": 73.0,
+  "position_pct": 80,
+  "position_label": "偏强操作",
+  "verdict": "顺势加码",
   "dimensions": {
     "breadth": {
-      "score": 9.6,
-      "label": "偏弱"
+      "score": 54.7,
+      "label": "🔥 极度高潮，警惕退潮"
     },
     "volume": {
-      "score": 21.0,
-      "label": "偏弱"
-    },
-    "sector": {
-      "score": 27.9,
-      "label": "偏弱"
-    },
-    "fund": {
-      "score": 66.2,
+      "score": 67.0,
       "label": "偏强"
     },
+    "sector": {
+      "score": 76.1,
+      "label": "偏强"
+    },
+    "fund": {
+      "score": 100,
+      "label": "强势"
+    },
     "trend": {
-      "score": 70.9,
+      "score": 71.1,
       "label": "偏强"
     },
     "sentiment": {
-      "score": 42.1,
-      "label": "⚠️ 结构性偏热，但市场普跌（涨股比18%）"
+      "score": 69.2,
+      "label": "🚀 涨停潮，情绪高涨"
     }
   },
   "indices": [
     {
       "name": "上证指数",
       "code": "000001",
-      "close": 3635.07,
-      "chg_pct": -0.12
+      "close": 3652.71,
+      "chg_pct": 0.49
     },
     {
       "name": "深证成指",
       "code": "399001",
-      "close": 10667.45,
-      "chg_pct": -0.94
+      "close": 10795.1,
+      "chg_pct": 1.2
     },
     {
       "name": "创业板指",
       "code": "399006",
-      "close": 2304.29,
-      "chg_pct": -1.35
+      "close": 2339.31,
+      "chg_pct": 1.52
     }
   ],
   "sectors_top": [
     {
-      "name": "陶瓷行业",
-      "zdf": 2.9583371319172,
-      "zljlr": null
-    },
-    {
       "name": "酒店旅游",
-      "zdf": 0.82719126146667,
+      "zdf": 5.0433867998948,
       "zljlr": null
     },
     {
-      "name": "酿酒行业",
-      "zdf": 0.69138352265572,
+      "name": "次新股",
+      "zdf": 2.6710124776881,
       "zljlr": null
     },
     {
-      "name": "船舶制造",
-      "zdf": 0.56046561759,
+      "name": "玻璃行业",
+      "zdf": 2.4760619226389,
       "zljlr": null
     },
     {
-      "name": "石油行业",
-      "zdf": 0.38889736159829,
+      "name": "服装鞋类",
+      "zdf": 2.2804648978633,
+      "zljlr": null
+    },
+    {
+      "name": "食品行业",
+      "zdf": 2.1504399040209,
       "zljlr": null
     }
   ],
   "sectors_rank": [
     {
-      "name": "陶瓷行业",
-      "zdf": 2.9583371319172,
-      "leader": "松发股份",
-      "leader_zdf": 4.435,
-      "stock_count": 8.0,
-      "amount": 62317281.0
-    },
-    {
       "name": "酒店旅游",
-      "zdf": 0.82719126146667,
+      "zdf": 5.0433867998948,
       "leader": "西安饮食",
-      "leader_zdf": 10.058,
+      "leader_zdf": 10.066,
       "stock_count": 35.0,
-      "amount": 767245791.0
+      "amount": 1142534858.0
     },
     {
-      "name": "酿酒行业",
-      "zdf": 0.69138352265572,
-      "leader": "会稽山",
-      "leader_zdf": 9.992,
-      "stock_count": 33.0,
-      "amount": 510764216.0
+      "name": "次新股",
+      "zdf": 2.6710124776881,
+      "leader": "臻宝科技",
+      "leader_zdf": 20.0,
+      "stock_count": 155.0,
+      "amount": 868157813.0
     },
     {
-      "name": "船舶制造",
-      "zdf": 0.56046561759,
-      "leader": "中国船舶",
-      "leader_zdf": 2.003,
-      "stock_count": 8.0,
-      "amount": 155267949.0
+      "name": "玻璃行业",
+      "zdf": 2.4760619226389,
+      "leader": "亚玛顿",
+      "leader_zdf": 5.597,
+      "stock_count": 19.0,
+      "amount": 382340047.0
     },
     {
-      "name": "石油行业",
-      "zdf": 0.38889736159829,
-      "leader": "海油工程",
-      "leader_zdf": 5.655,
-      "stock_count": 24.0,
-      "amount": 781201311.0
+      "name": "服装鞋类",
+      "zdf": 2.2804648978633,
+      "leader": "朗姿股份",
+      "leader_zdf": 10.006,
+      "stock_count": 49.0,
+      "amount": 1092782715.0
     },
     {
-      "name": "电器行业",
-      "zdf": 0.12167616334283,
-      "leader": "积成电子",
-      "leader_zdf": 10.051,
+      "name": "食品行业",
+      "zdf": 2.1504399040209,
+      "leader": "贝因美",
+      "leader_zdf": 10.023,
       "stock_count": 58.0,
-      "amount": 1072115016.0
+      "amount": 1396335802.0
     },
     {
-      "name": "发电设备",
-      "zdf": -0.26503567787971,
-      "leader": "天融信",
-      "leader_zdf": 5.556,
-      "stock_count": 65.0,
-      "amount": 1321482064.0
+      "name": "农林牧渔",
+      "zdf": 2.0891335747629,
+      "leader": "百洋股份",
+      "leader_zdf": 9.969,
+      "stock_count": 64.0,
+      "amount": 3126659249.0
     },
     {
-      "name": "汽车制造",
-      "zdf": -0.28598285696078,
-      "leader": "双林股份",
-      "leader_zdf": 8.833,
-      "stock_count": 103.0,
-      "amount": 2426436444.0
+      "name": "房地产",
+      "zdf": 2.0194647201946,
+      "leader": "珠免集团",
+      "leader_zdf": 10.022,
+      "stock_count": 123.0,
+      "amount": 4095456838.0
     },
     {
-      "name": "机械行业",
-      "zdf": -0.33526911333293,
-      "leader": "红相股份",
-      "leader_zdf": 10.769,
-      "stock_count": 211.0,
-      "amount": 5635444802.0
+      "name": "家具行业",
+      "zdf": 2.0132066355291,
+      "leader": "德尔未来",
+      "leader_zdf": 10.026,
+      "stock_count": 16.0,
+      "amount": 170832862.0
     },
     {
-      "name": "电子信息",
-      "zdf": -0.35295563952586,
-      "leader": "飞天诚信",
-      "leader_zdf": 19.966,
-      "stock_count": 247.0,
-      "amount": 10129011980.0
+      "name": "医疗器械",
+      "zdf": 2.0082926691676,
+      "leader": "乐普医疗",
+      "leader_zdf": 5.521,
+      "stock_count": 31.0,
+      "amount": 410179831.0
+    },
+    {
+      "name": "造纸行业",
+      "zdf": 1.9164402672737,
+      "leader": "恒丰纸业",
+      "leader_zdf": 6.827,
+      "stock_count": 24.0,
+      "amount": 888301118.0
     }
   ],
   "diagnostics": [
-    "量能节奏为预期的95%，盘中缩量，反弹持续性存疑",
-    "主线集中于陶瓷行业（2.96%），注意板块轮动风险"
+    "主线集中于酒店旅游（5.04%），注意板块轮动风险",
+    "⚠️ 市场情绪进入高潮区（涨跌比/涨跌停比极端），系统已自动降权防范退潮，建议降低仓位"
   ],
   "breadth_detail": {
-    "up": 1024,
-    "down": 4463,
-    "flat": 95,
+    "up": 4670,
+    "down": 786,
+    "flat": 126,
     "total": 5582,
-    "limit_up": 57,
-    "limit_down": 19,
-    "上涨比例": "18.3%",
+    "limit_up": 67,
+    "limit_down": 10,
+    "上涨比例": "83.7%",
     "涨跌停比": null,
-    "市场状态": "冰点",
-    "计分模型": "反身性冷却(非对称)",
-    "情绪定性": "⚠️ 结构性偏热，但市场普跌（涨股比18%）",
-    "overheat": false
+    "市场状态": "🔥 高潮预警 · 警惕退潮",
+    "计分模型": "反身性冷却(抛物线)",
+    "情绪定性": "🚀 涨停潮，情绪高涨",
+    "overheat": true
   },
   "breadth_realtime": true,
-  "overheat": false,
-  "market_status": "冰点",
+  "overheat": true,
+  "market_status": "🔥 高潮预警 · 警惕退潮",
   "icepoint": {
     "active": false,
     "days": 0,
@@ -189,16 +189,16 @@
     "corrected_score": null,
     "message": "",
     "note": "",
-    "up_ratio": 18.3
+    "up_ratio": 83.7
   },
   "source": "新浪/腾讯公开接口 (GitHub Actions)",
   "volume_detail": {
-    "累计成交额_亿": 14308.9,
-    "当前时点": "05:52",
+    "累计成交额_亿": 16775.7,
+    "当前时点": "00:22",
     "预期累计占比": "100.0%",
     "预期累计额_亿": 15000.0,
-    "量能节奏_pace": 0.95,
-    "量价配合": "普跌放量 ×0.45",
+    "量能节奏_pace": 1.12,
+    "量价配合": "普涨放量 ×1.15",
     "基准日成交额_亿": 15000.0
   },
   "methodology": {
@@ -209,7 +209,7 @@
     },
     "volume": {
       "数据源": "新浪两市累计成交额(实时累加)",
-      "时段口径": "当前时点累计成交额 ÷ 该时点预期累计占比（05:52 时点预期占比 100.0%）",
+      "时段口径": "当前时点累计成交额 ÷ 该时点预期累计占比（00:22 时点预期占比 100.0%）",
       "说明": "用盘中时点匹配的累计占比归一化，解决上午被全天阈值压低的问题"
     },
     "sector": {
@@ -236,21 +236,21 @@
   "range_warning": {
     "available": true,
     "index_name": "上证指数",
-    "current": 3635.07,
-    "current_high": 3644.24,
+    "current": 3652.71,
+    "current_high": 3679.27,
     "short": {
       "available": true,
       "window_days": 33,
       "support": 3455.04,
       "resistance": 3708.2,
-      "position_pct": 71.1,
+      "position_pct": 78.1,
       "zone": "mid",
       "signal": "none",
       "chip": "观望",
       "signal_text": "指数处于区间中部，方向不明；建议持仓观望，等待向上突破或向下回踩确认。",
       "breakout": false,
       "failed_breakout": false,
-      "vol_ratio": 0.89,
+      "vol_ratio": 0.97,
       "note": "区间基于近33个交易日的高低(下沿3455.04~上沿3708.2)；接近上/下沿±5%触发预警；有效突破需收盘站稳上沿上方1%"
     },
     "medium": {
@@ -258,145 +258,135 @@
       "window_days": 99,
       "support": 3455.04,
       "resistance": 3995.18,
-      "position_pct": 33.3,
+      "position_pct": 36.6,
       "zone": "mid",
       "signal": "none",
       "chip": "观望",
       "signal_text": "指数处于区间中部，方向不明；建议持仓观望，等待向上突破或向下回踩确认。",
       "breakout": false,
       "failed_breakout": false,
-      "vol_ratio": 0.86,
+      "vol_ratio": 0.94,
       "note": "区间基于近99个交易日的高低(下沿3455.04~上沿3995.18)；接近上/下沿±5%触发预警；有效突破需收盘站稳上沿上方1%"
     },
     "summary_signal": "none",
     "summary_chip": "观望",
-    "summary_text": "短线位于区间71%、中线位于区间33%，均未触发预警；市场处震荡格局、方向不明，建议持仓观望，等待向上突破或向下回踩确认。"
+    "summary_text": "短线位于区间78%、中线位于区间37%，均未触发预警；市场处震荡格局、方向不明，建议持仓观望，等待向上突破或向下回踩确认。"
   },
   "limitup": {
     "highest": {
-      "code": "002268",
-      "name": "电科网安",
-      "consecutive_days": 5,
-      "chg": 10.02,
-      "price": 22.51
+      "code": "000721",
+      "name": "西安饮食",
+      "consecutive_days": 4,
+      "chg": 10.07,
+      "price": 8.31
     },
     "top5": [
       {
-        "code": "002268",
-        "name": "电科网安",
-        "chg": 10.02,
-        "consecutive_days": 5,
-        "price": 22.51
-      },
-      {
-        "code": "000521",
-        "name": "长虹美菱",
-        "chg": 10.05,
-        "consecutive_days": 4,
-        "price": 6.68
-      },
-      {
         "code": "000721",
         "name": "西安饮食",
-        "chg": 10.06,
-        "consecutive_days": 3,
-        "price": 7.55
-      },
-      {
-        "code": "603040",
-        "name": "新坐标",
-        "chg": 10.0,
-        "consecutive_days": 3,
-        "price": 48.18
+        "chg": 10.07,
+        "consecutive_days": 4,
+        "price": 8.31
       },
       {
         "code": "601579",
         "name": "会稽山",
-        "chg": 9.99,
+        "chg": 9.98,
+        "consecutive_days": 4,
+        "price": 29.3
+      },
+      {
+        "code": "002467",
+        "name": "二六三",
+        "chg": 10.06,
         "consecutive_days": 3,
-        "price": 26.64
+        "price": 5.58
+      },
+      {
+        "code": "603360",
+        "name": "百傲化学",
+        "chg": 10.04,
+        "consecutive_days": 3,
+        "price": 12.49
+      },
+      {
+        "code": "603316",
+        "name": "诚邦股份",
+        "chg": 9.97,
+        "consecutive_days": 3,
+        "price": 12.46
       }
     ],
-    "total": 57,
+    "total": 67,
     "calc_note": "连板天数由腾讯日K从最新往回连续涨停计数(阈值:北交所30/双创20/ST5/主板10)；题材与行业需东方财富涨停池(当前限流)暂未补充，故仅输出可验证的连板高度与天数"
   },
   "sector_fund_top": [
     {
-      "name": "其他计算机设备",
-      "zdf": 0.82,
-      "net_inflow_yi": 19.08,
-      "net_inflow_pct": 5.35
+      "name": "电子",
+      "zdf": 1.35,
+      "net_inflow_yi": 104.43,
+      "net_inflow_pct": 2.2
     },
     {
-      "name": "计算机设备",
-      "zdf": 0.28,
-      "net_inflow_yi": 18.63,
-      "net_inflow_pct": 4.64
+      "name": "半导体",
+      "zdf": 1.74,
+      "net_inflow_yi": 94.92,
+      "net_inflow_pct": 3.22
+    },
+    {
+      "name": "半导体设备",
+      "zdf": 2.56,
+      "net_inflow_yi": 48.19,
+      "net_inflow_pct": 6.79
+    },
+    {
+      "name": "通信",
+      "zdf": 1.5,
+      "net_inflow_yi": 30.52,
+      "net_inflow_pct": 2.68
+    },
+    {
+      "name": "机械设备",
+      "zdf": 1.27,
+      "net_inflow_yi": 29.03,
+      "net_inflow_pct": 2.21
     },
     {
       "name": "数字芯片设计",
-      "zdf": -0.15,
-      "net_inflow_yi": 9.14,
-      "net_inflow_pct": 0.98
+      "zdf": 0.99,
+      "net_inflow_yi": 23.44,
+      "net_inflow_pct": 2.19
     },
     {
-      "name": "光学元件",
-      "zdf": 0.79,
-      "net_inflow_yi": 6.25,
-      "net_inflow_pct": 3.99
+      "name": "通信设备",
+      "zdf": 1.38,
+      "net_inflow_yi": 21.11,
+      "net_inflow_pct": 2.07
     },
     {
-      "name": "林业Ⅲ",
-      "zdf": 2.1,
-      "net_inflow_yi": 5.4,
-      "net_inflow_pct": 26.38
-    },
-    {
-      "name": "林业Ⅱ",
-      "zdf": 2.1,
-      "net_inflow_yi": 5.4,
-      "net_inflow_pct": 26.38
-    },
-    {
-      "name": "照明设备Ⅲ",
-      "zdf": -0.15,
-      "net_inflow_yi": 5.02,
-      "net_inflow_pct": 17.99
-    },
-    {
-      "name": "照明设备Ⅱ",
-      "zdf": -0.15,
-      "net_inflow_yi": 5.02,
-      "net_inflow_pct": 17.99
-    },
-    {
-      "name": "横向通用软件",
-      "zdf": 1.12,
-      "net_inflow_yi": 4.56,
-      "net_inflow_pct": 3.27
-    },
-    {
-      "name": "集成电路制造",
-      "zdf": 0.78,
-      "net_inflow_yi": 4.43,
+      "name": "电力设备",
+      "zdf": 1.41,
+      "net_inflow_yi": 20.52,
       "net_inflow_pct": 2.28
+    },
+    {
+      "name": "食品饮料",
+      "zdf": 3.77,
+      "net_inflow_yi": 18.09,
+      "net_inflow_pct": 3.91
+    },
+    {
+      "name": "彩电",
+      "zdf": 0.81,
+      "net_inflow_yi": 17.61,
+      "net_inflow_pct": 17.96
     }
   ],
   "temperature_history": [
     {
-      "time": "03:12",
-      "score": 33.4,
-      "position": 30
-    },
-    {
-      "time": "05:32",
-      "score": 35.7,
-      "position": 30
-    },
-    {
-      "time": "05:52",
-      "score": 35.7,
-      "position": 30
+      "time": "00:22",
+      "score": 73.0,
+      "position": 80
     }
   ]
 }
