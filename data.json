@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-15 00:51",
+  "updated_at": "2026-12-15 02:22",
   "trading": true,
   "caliber": "intraday_realtime",
-  "score": 65.0,
+  "score": 69.4,
   "position_pct": 80,
   "position_label": "偏强操作",
   "verdict": "顺势加码",
@@ -20,8 +20,8 @@
       "label": "偏强"
     },
     "fund": {
-      "score": 58.8,
-      "label": "中性"
+      "score": 81.2,
+      "label": "强势"
     },
     "trend": {
       "score": 38.5,
@@ -195,7 +195,7 @@
   "source": "新浪/腾讯公开接口 (GitHub Actions)",
   "volume_detail": {
     "累计成交额_亿": 14979.5,
-    "当前时点": "00:51",
+    "当前时点": "02:22",
     "预期累计占比": "100.0%",
     "预期累计额_亿": 15000.0,
     "量能节奏_pace": 1.0,
@@ -210,7 +210,7 @@
     },
     "volume": {
       "数据源": "新浪两市累计成交额(实时累加)",
-      "时段口径": "当前时点累计成交额 ÷ 该时点预期累计占比（00:51 时点预期占比 100.0%）",
+      "时段口径": "当前时点累计成交额 ÷ 该时点预期累计占比（02:22 时点预期占比 100.0%）",
       "说明": "用盘中时点匹配的累计占比归一化，解决上午被全天阈值压低的问题"
     },
     "sector": {
@@ -321,10 +321,77 @@
     "total": 58,
     "calc_note": "连板天数由腾讯日K从最新往回连续涨停计数(阈值:北交所30/双创20/ST5/主板10)；题材与行业需东方财富涨停池(当前限流)暂未补充，故仅输出可验证的连板高度与天数"
   },
+  "sector_fund_top": [
+    {
+      "name": "汽车",
+      "zdf": 1.62,
+      "net_inflow_yi": 35.3,
+      "net_inflow_pct": 5.02
+    },
+    {
+      "name": "电力设备",
+      "zdf": 1.47,
+      "net_inflow_yi": 28.91,
+      "net_inflow_pct": 2.84
+    },
+    {
+      "name": "汽车零部件",
+      "zdf": 1.57,
+      "net_inflow_yi": 19.19,
+      "net_inflow_pct": 3.73
+    },
+    {
+      "name": "电网设备",
+      "zdf": 2.67,
+      "net_inflow_yi": 15.46,
+      "net_inflow_pct": 4.58
+    },
+    {
+      "name": "机械设备",
+      "zdf": 0.92,
+      "net_inflow_yi": 14.8,
+      "net_inflow_pct": 1.25
+    },
+    {
+      "name": "通信",
+      "zdf": 0.22,
+      "net_inflow_yi": 14.6,
+      "net_inflow_pct": 1.57
+    },
+    {
+      "name": "乘用车",
+      "zdf": 3.84,
+      "net_inflow_yi": 14.29,
+      "net_inflow_pct": 14.69
+    },
+    {
+      "name": "通信网络设备及器件",
+      "zdf": 0.58,
+      "net_inflow_yi": 13.1,
+      "net_inflow_pct": 2.49
+    },
+    {
+      "name": "通用设备",
+      "zdf": 0.97,
+      "net_inflow_yi": 12.61,
+      "net_inflow_pct": 2.45
+    },
+    {
+      "name": "底盘与发动机系统",
+      "zdf": 1.78,
+      "net_inflow_yi": 11.91,
+      "net_inflow_pct": 4.39
+    }
+  ],
   "temperature_history": [
     {
       "time": "00:51",
       "score": 65.0,
+      "position": 80
+    },
+    {
+      "time": "02:22",
+      "score": 69.4,
       "position": 80
     }
   ]
