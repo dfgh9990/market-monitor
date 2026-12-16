@@ -1,205 +1,206 @@
 {
-  "updated_at": "2026-12-16 06:32",
+  "updated_at": "2026-12-16 09:26",
   "trading": true,
   "caliber": "intraday_realtime",
-  "score": 54.1,
-  "position_pct": 60,
-  "position_label": "震荡灵活",
-  "verdict": "高抛低吸",
+  "score": 15.6,
+  "position_pct": 0,
+  "position_label": "极端风险",
+  "verdict": "强制休息",
   "dimensions": {
     "breadth": {
-      "score": 67.0,
-      "label": "正常"
+      "score": 0,
+      "label": "极弱 · 冰点（强制空仓）"
     },
     "volume": {
-      "score": 32.6,
-      "label": "偏弱"
+      "score": 0,
+      "label": "极弱"
     },
     "sector": {
-      "score": 41.2,
-      "label": "中性"
+      "score": 10.0,
+      "label": "极弱"
     },
     "fund": {
-      "score": 83.3,
-      "label": "强势"
+      "score": 47.5,
+      "label": "中性"
     },
     "trend": {
       "score": 33.7,
       "label": "偏弱"
     },
     "sentiment": {
-      "score": 41.8,
-      "label": "⚠️ 涨跌停结构偏热，市场偏弱（涨股比38%）"
+      "score": 7.0,
+      "label": "⚠️ 结构性偏热，但市场普跌（涨股比0%）"
     }
   },
   "indices": [
     {
       "name": "上证指数",
       "code": "000001",
-      "close": 3627.56,
-      "chg_pct": -0.14
+      "close": 3608.43,
+      "chg_pct": -0.53
     },
     {
       "name": "深证成指",
       "code": "399001",
-      "close": 10771.87,
-      "chg_pct": 0.21
+      "close": 10694.15,
+      "chg_pct": -0.72
     },
     {
       "name": "创业板指",
       "code": "399006",
-      "close": 2329.16,
-      "chg_pct": 0.28
+      "close": 2309.03,
+      "chg_pct": -0.86
     }
   ],
   "sectors_top": [
     {
-      "name": "摩托车",
-      "zdf": 2.9588534442903,
+      "name": "玻璃行业",
+      "zdf": 0.0,
       "zljlr": null
     },
     {
-      "name": "供水供气",
-      "zdf": 2.1661703742629,
+      "name": "船舶制造",
+      "zdf": 0.0,
       "zljlr": null
     },
     {
-      "name": "次新股",
-      "zdf": 2.0253086240369,
+      "name": "传媒娱乐",
+      "zdf": 0.0,
       "zljlr": null
     },
     {
-      "name": "电子器件",
-      "zdf": 1.6226017259675,
+      "name": "电力行业",
+      "zdf": 0.0,
       "zljlr": null
     },
     {
-      "name": "陶瓷行业",
-      "zdf": 1.4610095892889,
+      "name": "电器行业",
+      "zdf": 0.0,
       "zljlr": null
     }
   ],
   "sectors_rank": [
     {
-      "name": "摩托车",
-      "zdf": 2.9588534442903,
-      "leader": "电科芯片",
-      "leader_zdf": 10.01,
-      "stock_count": 6.0,
-      "amount": 153260329.0
+      "name": "玻璃行业",
+      "zdf": 0.0,
+      "leader": "--",
+      "leader_zdf": 0.0,
+      "stock_count": 19.0,
+      "amount": 0.0
     },
     {
-      "name": "供水供气",
-      "zdf": 2.1661703742629,
-      "leader": "大连热电",
-      "leader_zdf": 10.03,
-      "stock_count": 25.0,
-      "amount": 422726421.0
+      "name": "船舶制造",
+      "zdf": 0.0,
+      "leader": "--",
+      "leader_zdf": 0.0,
+      "stock_count": 8.0,
+      "amount": 0.0
     },
     {
-      "name": "次新股",
-      "zdf": 2.0253086240369,
-      "leader": "尚水智能",
-      "leader_zdf": 20.0,
-      "stock_count": 155.0,
-      "amount": 537999021.0
+      "name": "传媒娱乐",
+      "zdf": 0.0,
+      "leader": "--",
+      "leader_zdf": 0.0,
+      "stock_count": 40.0,
+      "amount": 0.0
+    },
+    {
+      "name": "电力行业",
+      "zdf": 0.0,
+      "leader": "--",
+      "leader_zdf": 0.0,
+      "stock_count": 62.0,
+      "amount": 0.0
+    },
+    {
+      "name": "电器行业",
+      "zdf": 0.0,
+      "leader": "--",
+      "leader_zdf": 0.0,
+      "stock_count": 58.0,
+      "amount": 0.0
     },
     {
       "name": "电子器件",
-      "zdf": 1.6226017259675,
-      "leader": "台基股份",
-      "leader_zdf": 10.843,
+      "zdf": 0.0,
+      "leader": "--",
+      "leader_zdf": 0.0,
       "stock_count": 152.0,
-      "amount": 4531884291.0
+      "amount": 0.0
     },
     {
-      "name": "陶瓷行业",
-      "zdf": 1.4610095892889,
-      "leader": "悦心健康",
-      "leader_zdf": 3.093,
-      "stock_count": 8.0,
-      "amount": 145189626.0
+      "name": "电子信息",
+      "zdf": 0.0,
+      "leader": "--",
+      "leader_zdf": 0.0,
+      "stock_count": 247.0,
+      "amount": 0.0
     },
     {
-      "name": "家具行业",
-      "zdf": 0.84807115523839,
-      "leader": "友邦吊顶",
-      "leader_zdf": 3.403,
-      "stock_count": 16.0,
-      "amount": 237290527.0
+      "name": "房地产",
+      "zdf": 0.0,
+      "leader": "--",
+      "leader_zdf": 0.0,
+      "stock_count": 123.0,
+      "amount": 0.0
     },
     {
-      "name": "仪器仪表",
-      "zdf": 0.74015563747001,
-      "leader": "紫竹高科",
-      "leader_zdf": 10.026,
-      "stock_count": 48.0,
-      "amount": 976798983.0
+      "name": "发电设备",
+      "zdf": 0.0,
+      "leader": "--",
+      "leader_zdf": 0.0,
+      "stock_count": 65.0,
+      "amount": 0.0
     },
     {
-      "name": "公路桥梁",
-      "zdf": 0.73046018991965,
-      "leader": "福建高速",
-      "leader_zdf": 3.073,
-      "stock_count": 20.0,
-      "amount": 338403726.0
-    },
-    {
-      "name": "汽车制造",
-      "zdf": 0.68554165537008,
-      "leader": "精锻科技",
-      "leader_zdf": 12.647,
-      "stock_count": 103.0,
-      "amount": 3255326396.0
-    },
-    {
-      "name": "有色金属",
-      "zdf": 0.54101917893528,
-      "leader": "中稀有色",
-      "leader_zdf": 6.464,
-      "stock_count": 72.0,
-      "amount": 1907837950.0
+      "name": "飞机制造",
+      "zdf": 0.0,
+      "leader": "--",
+      "leader_zdf": 0.0,
+      "stock_count": 14.0,
+      "amount": 0.0
     }
   ],
   "diagnostics": [
-    "量能节奏为预期的91%，盘中缩量，反弹持续性存疑",
+    "量能节奏为预期的0%，盘中缩量，反弹持续性存疑",
     "指数低于中长期均线，中期趋势仍偏弱",
-    "主线集中于摩托车（2.96%），注意板块轮动风险"
+    "主线集中于玻璃行业（0.00%），注意板块轮动风险",
+    "❄️ 市场冰点（首日出现）：恐慌初期，不抄底，继续观望。"
   ],
   "breadth_detail": {
-    "up": 2146,
-    "down": 3260,
-    "flat": 175,
+    "up": 0,
+    "down": 3481,
+    "flat": 2100,
     "total": 5581,
-    "limit_up": 46,
-    "limit_down": 48,
-    "上涨比例": "38.5%",
+    "limit_up": 0,
+    "limit_down": 7,
+    "上涨比例": "0.0%",
     "涨跌停比": null,
-    "市场状态": "正常",
-    "计分模型": "反身性冷却(非对称)",
-    "情绪定性": "⚠️ 涨跌停结构偏热，市场偏弱（涨股比38%）",
+    "市场状态": "冰点·首日（恐慌初期·不抄底·继续观望）",
+    "计分模型": "冰点（首日·不抄底）",
+    "情绪定性": "⚠️ 结构性偏热，但市场普跌（涨股比0%）",
     "overheat": false
   },
   "breadth_realtime": true,
   "overheat": false,
-  "market_status": "正常",
+  "market_status": "冰点·首日（恐慌初期·不抄底·继续观望）",
   "icepoint": {
-    "active": false,
-    "days": 0,
-    "level": 0,
+    "active": true,
+    "days": 1,
+    "level": 1,
     "corrected_score": null,
-    "message": "",
-    "note": "",
-    "up_ratio": 38.5
+    "message": "❄️ 市场冰点（首日出现）：恐慌初期，不抄底，继续观望。",
+    "note": "冰点·首日（恐慌初期·不抄底·继续观望）",
+    "up_ratio": 0.0
   },
   "source": "新浪/腾讯公开接口 (GitHub Actions)",
   "volume_detail": {
-    "累计成交额_亿": 13598.8,
-    "当前时点": "06:32",
+    "累计成交额_亿": 70.3,
+    "当前时点": "09:26",
     "预期累计占比": "100.0%",
     "预期累计额_亿": 15000.0,
-    "量能节奏_pace": 0.91,
-    "量价配合": "弱市放量 ×0.75",
+    "量能节奏_pace": 0.0,
+    "量价配合": "普跌放量 ×0.45",
     "基准日成交额_亿": 15000.0
   },
   "methodology": {
@@ -210,7 +211,7 @@
     },
     "volume": {
       "数据源": "新浪两市累计成交额(实时累加)",
-      "时段口径": "当前时点累计成交额 ÷ 该时点预期累计占比（06:32 时点预期占比 100.0%）",
+      "时段口径": "当前时点累计成交额 ÷ 该时点预期累计占比（09:26 时点预期占比 100.0%）",
       "说明": "用盘中时点匹配的累计占比归一化，解决上午被全天阈值压低的问题"
     },
     "sector": {
@@ -273,114 +274,66 @@
     "summary_chip": "观望",
     "summary_text": "短线位于区间70%、中线位于区间32%，均未触发预警；市场处震荡格局、方向不明，建议持仓观望，等待向上突破或向下回踩确认。"
   },
-  "limitup": {
-    "highest": {
-      "code": "603370",
-      "name": "华新精科",
-      "consecutive_days": 5,
-      "chg": 10.02,
-      "price": 36.58
-    },
-    "top5": [
-      {
-        "code": "603370",
-        "name": "华新精科",
-        "chg": 10.02,
-        "consecutive_days": 5,
-        "price": 36.58
-      },
-      {
-        "code": "600719",
-        "name": "大连热电",
-        "chg": 10.03,
-        "consecutive_days": 3,
-        "price": 7.46
-      },
-      {
-        "code": "600818",
-        "name": "ST中路",
-        "chg": 6.99,
-        "consecutive_days": 3,
-        "price": 8.11
-      },
-      {
-        "code": "001259",
-        "name": "利仁科技",
-        "chg": 10.01,
-        "consecutive_days": 2,
-        "price": 40.67
-      },
-      {
-        "code": "000572",
-        "name": "海马汽车",
-        "chg": 10.0,
-        "consecutive_days": 2,
-        "price": 3.41
-      }
-    ],
-    "total": 46,
-    "calc_note": "连板天数由腾讯日K从最新往回连续涨停计数(阈值:北交所30/双创20/ST5/主板10)；题材与行业需东方财富涨停池(当前限流)暂未补充，故仅输出可验证的连板高度与天数"
-  },
   "sector_fund_top": [
     {
-      "name": "半导体",
-      "zdf": 1.82,
-      "net_inflow_yi": 43.25,
-      "net_inflow_pct": 2.51
+      "name": "综合Ⅲ",
+      "zdf": -0.64,
+      "net_inflow_yi": null,
+      "net_inflow_pct": null
     },
     {
-      "name": "电子",
-      "zdf": 0.75,
-      "net_inflow_yi": 29.91,
-      "net_inflow_pct": 1.03
+      "name": "稀土",
+      "zdf": -0.89,
+      "net_inflow_yi": null,
+      "net_inflow_pct": null
     },
     {
-      "name": "通信网络设备及器件",
-      "zdf": -0.1,
-      "net_inflow_yi": 22.48,
-      "net_inflow_pct": 3.93
+      "name": "钨",
+      "zdf": -0.96,
+      "net_inflow_yi": null,
+      "net_inflow_pct": null
     },
     {
-      "name": "通信设备",
-      "zdf": -0.43,
-      "net_inflow_yi": 20.38,
-      "net_inflow_pct": 2.55
+      "name": "其他小金属",
+      "zdf": -0.62,
+      "net_inflow_yi": null,
+      "net_inflow_pct": null
     },
     {
-      "name": "通信",
-      "zdf": -0.7,
-      "net_inflow_yi": 19.83,
-      "net_inflow_pct": 2.16
+      "name": "钼",
+      "zdf": -0.97,
+      "net_inflow_yi": null,
+      "net_inflow_pct": null
     },
     {
-      "name": "半导体设备",
-      "zdf": 3.87,
-      "net_inflow_yi": 17.61,
-      "net_inflow_pct": 4.38
+      "name": "镍",
+      "zdf": -0.5,
+      "net_inflow_yi": null,
+      "net_inflow_pct": null
     },
     {
-      "name": "汽车",
-      "zdf": 0.98,
-      "net_inflow_yi": 15.32,
-      "net_inflow_pct": 2.18
+      "name": "锂",
+      "zdf": -0.38,
+      "net_inflow_yi": null,
+      "net_inflow_pct": null
     },
     {
-      "name": "汽车零部件",
-      "zdf": 1.0,
-      "net_inflow_yi": 11.98,
-      "net_inflow_pct": 2.26
+      "name": "钴",
+      "zdf": -0.61,
+      "net_inflow_yi": null,
+      "net_inflow_pct": null
     },
     {
-      "name": "自动化设备",
-      "zdf": 1.89,
-      "net_inflow_yi": 10.09,
-      "net_inflow_pct": 3.13
+      "name": "其他金属新材料",
+      "zdf": -0.67,
+      "net_inflow_yi": null,
+      "net_inflow_pct": null
     },
     {
-      "name": "数字芯片设计",
-      "zdf": 1.22,
-      "net_inflow_yi": 9.05,
-      "net_inflow_pct": 1.49
+      "name": "磁性材料",
+      "zdf": -0.75,
+      "net_inflow_yi": null,
+      "net_inflow_pct": null
     }
   ],
   "temperature_history": [
@@ -393,6 +346,11 @@
       "time": "06:32",
       "score": 54.1,
       "position": 60
+    },
+    {
+      "time": "09:26",
+      "score": 15.6,
+      "position": 0
     }
   ]
 }
