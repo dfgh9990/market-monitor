@@ -1,187 +1,188 @@
 {
-  "updated_at": "2026-12-22 00:24",
+  "updated_at": "2026-12-22 17:47",
   "trading": true,
   "caliber": "intraday_realtime",
-  "score": 61.2,
-  "position_pct": 80,
-  "position_label": "偏强操作",
-  "verdict": "顺势加码",
+  "score": 28.0,
+  "position_pct": 30,
+  "position_label": "偏弱防守",
+  "verdict": "只卖不买",
   "dimensions": {
     "breadth": {
-      "score": 52.6,
-      "label": "🔥 极度高潮，警惕退潮"
+      "score": 12.4,
+      "label": "偏弱"
     },
     "volume": {
-      "score": 50.4,
-      "label": "中性"
+      "score": 21.3,
+      "label": "偏弱"
     },
     "sector": {
-      "score": 75.6,
-      "label": "偏强"
+      "score": 23.4,
+      "label": "偏弱"
     },
     "fund": {
-      "score": 66.4,
+      "score": 60.5,
       "label": "偏强"
     },
     "trend": {
-      "score": 46.6,
-      "label": "中性"
+      "score": 13.5,
+      "label": "极弱"
     },
     "sentiment": {
-      "score": 74.2,
-      "label": "🔥 情绪极度亢奋（百股涨停），危险！"
+      "score": 36.2,
+      "label": "⚠️ 结构性偏热，但市场普跌（涨股比19%）"
     }
   },
   "indices": [
     {
       "name": "上证指数",
       "code": "000001",
-      "close": 3624.26,
-      "chg_pct": 0.12
+      "close": 3603.06,
+      "chg_pct": -0.58
     },
     {
       "name": "深证成指",
       "code": "399001",
-      "close": 10833.03,
-      "chg_pct": 1.03
+      "close": 10621.37,
+      "chg_pct": -1.95
     },
     {
       "name": "创业板指",
       "code": "399006",
-      "close": 2365.32,
-      "chg_pct": 1.15
+      "close": 2284.84,
+      "chg_pct": -3.4
     }
   ],
   "sectors_top": [
     {
-      "name": "飞机制造",
-      "zdf": 5.171783625731,
+      "name": "酿酒行业",
+      "zdf": 1.8335869385541,
       "zljlr": null
     },
     {
-      "name": "传媒娱乐",
-      "zdf": 3.9153198269975,
+      "name": "农药化肥",
+      "zdf": 0.59740193710756,
       "zljlr": null
     },
     {
-      "name": "电子信息",
-      "zdf": 3.7459589318728,
+      "name": "船舶制造",
+      "zdf": 0.55338541666667,
       "zljlr": null
     },
     {
-      "name": "医疗器械",
-      "zdf": 3.5607596287208,
+      "name": "金融行业",
+      "zdf": 0.47644438328833,
       "zljlr": null
     },
     {
-      "name": "纺织机械",
-      "zdf": 3.0601551037518,
+      "name": "食品行业",
+      "zdf": 0.42769119246104,
       "zljlr": null
     }
   ],
   "sectors_rank": [
     {
-      "name": "飞机制造",
-      "zdf": 5.171783625731,
-      "leader": "航发科技",
-      "leader_zdf": 9.997,
-      "stock_count": 14.0,
-      "amount": 385899540.0
-    },
-    {
-      "name": "传媒娱乐",
-      "zdf": 3.9153198269975,
-      "leader": "ST华谊",
-      "leader_zdf": 19.78,
-      "stock_count": 40.0,
-      "amount": 1398139847.0
-    },
-    {
-      "name": "电子信息",
-      "zdf": 3.7459589318728,
-      "leader": "拓尔思",
-      "leader_zdf": 20.0,
-      "stock_count": 247.0,
-      "amount": 10548380416.0
-    },
-    {
-      "name": "医疗器械",
-      "zdf": 3.5607596287208,
-      "leader": "迪安诊断",
-      "leader_zdf": 10.407,
-      "stock_count": 31.0,
-      "amount": 408785187.0
-    },
-    {
-      "name": "纺织机械",
-      "zdf": 3.0601551037518,
-      "leader": "中捷资源",
-      "leader_zdf": 10.194,
-      "stock_count": 8.0,
-      "amount": 128384805.0
-    },
-    {
-      "name": "印刷包装",
-      "zdf": 2.7783878761256,
-      "leader": "蓝色光标",
-      "leader_zdf": 7.325,
-      "stock_count": 20.0,
-      "amount": 715297564.0
-    },
-    {
-      "name": "摩托车",
-      "zdf": 2.7011576389881,
-      "leader": "千里科技",
-      "leader_zdf": 5.801,
-      "stock_count": 6.0,
-      "amount": 360557275.0
-    },
-    {
-      "name": "汽车制造",
-      "zdf": 2.5053780977455,
-      "leader": "双林股份",
-      "leader_zdf": 14.261,
-      "stock_count": 103.0,
-      "amount": 3198156750.0
-    },
-    {
-      "name": "塑料制品",
-      "zdf": 2.417683628828,
-      "leader": "国机通用",
-      "leader_zdf": 6.813,
+      "name": "酿酒行业",
+      "zdf": 1.8335869385541,
+      "leader": "皇台酒业",
+      "leader_zdf": 7.481,
       "stock_count": 33.0,
-      "amount": 503581791.0
+      "amount": 354637013.0
     },
     {
-      "name": "其它行业",
-      "zdf": 2.2903477546829,
-      "leader": "高伟达",
-      "leader_zdf": 20.041,
-      "stock_count": 202.0,
-      "amount": 906663338.0
+      "name": "农药化肥",
+      "zdf": 0.59740193710756,
+      "leader": "红太阳",
+      "leader_zdf": 9.982,
+      "stock_count": 46.0,
+      "amount": 787485826.0
+    },
+    {
+      "name": "船舶制造",
+      "zdf": 0.55338541666667,
+      "leader": "ST亚光",
+      "leader_zdf": 3.488,
+      "stock_count": 8.0,
+      "amount": 154639572.0
+    },
+    {
+      "name": "金融行业",
+      "zdf": 0.47644438328833,
+      "leader": "中信银行",
+      "leader_zdf": 3.282,
+      "stock_count": 51.0,
+      "amount": 3094172493.0
+    },
+    {
+      "name": "食品行业",
+      "zdf": 0.42769119246104,
+      "leader": "凯撒旅业",
+      "leader_zdf": 9.946,
+      "stock_count": 58.0,
+      "amount": 1005001200.0
+    },
+    {
+      "name": "公路桥梁",
+      "zdf": 0.27981236112254,
+      "leader": "重庆路桥",
+      "leader_zdf": 2.356,
+      "stock_count": 20.0,
+      "amount": 275673124.0
+    },
+    {
+      "name": "陶瓷行业",
+      "zdf": -0.0046882325363338,
+      "leader": "恒力重工",
+      "leader_zdf": 0.297,
+      "stock_count": 8.0,
+      "amount": 75096796.0
+    },
+    {
+      "name": "农林牧渔",
+      "zdf": -0.012550988390336,
+      "leader": "东方海洋",
+      "leader_zdf": 9.012,
+      "stock_count": 64.0,
+      "amount": 2423912260.0
+    },
+    {
+      "name": "煤炭行业",
+      "zdf": -0.10308481302992,
+      "leader": "百花医药",
+      "leader_zdf": 2.002,
+      "stock_count": 41.0,
+      "amount": 1389206708.0
+    },
+    {
+      "name": "交通运输",
+      "zdf": -0.15682374541004,
+      "leader": "海峡股份",
+      "leader_zdf": 6.228,
+      "stock_count": 87.0,
+      "amount": 2014396129.0
     }
   ],
   "diagnostics": [
-    "主线集中于飞机制造（5.17%），注意板块轮动风险",
-    "⚠️ 市场情绪进入高潮区（涨跌比/涨跌停比极端），系统已自动降权防范退潮，建议降低仓位"
+    "量能节奏为预期的96%，盘中缩量，反弹持续性存疑",
+    "指数低于中长期均线，中期趋势仍偏弱",
+    "主线集中于酿酒行业（1.83%），注意板块轮动风险"
   ],
   "breadth_detail": {
-    "up": 4713,
-    "down": 777,
-    "flat": 92,
+    "up": 1080,
+    "down": 4404,
+    "flat": 98,
     "total": 5582,
-    "limit_up": 105,
-    "limit_down": 20,
-    "上涨比例": "84.4%",
+    "limit_up": 43,
+    "limit_down": 31,
+    "上涨比例": "19.3%",
     "涨跌停比": null,
-    "市场状态": "🔥 高潮预警 · 警惕退潮",
-    "计分模型": "反身性冷却(抛物线)",
-    "情绪定性": "🔥 情绪极度亢奋（百股涨停），危险！",
-    "overheat": true
+    "市场状态": "冰点",
+    "计分模型": "反身性冷却(非对称)",
+    "情绪定性": "⚠️ 结构性偏热，但市场普跌（涨股比19%）",
+    "overheat": false
   },
   "breadth_realtime": true,
-  "overheat": true,
-  "market_status": "🔥 高潮预警 · 警惕退潮",
+  "overheat": false,
+  "market_status": "冰点",
   "icepoint": {
     "active": false,
     "days": 0,
@@ -189,16 +190,16 @@
     "corrected_score": null,
     "message": "",
     "note": "",
-    "up_ratio": 84.4
+    "up_ratio": 19.3
   },
   "source": "新浪/腾讯公开接口 (GitHub Actions)",
   "volume_detail": {
-    "累计成交额_亿": 13680.7,
-    "当前时点": "00:24",
+    "累计成交额_亿": 14427.9,
+    "当前时点": "17:47",
     "预期累计占比": "100.0%",
     "预期累计额_亿": 15000.0,
-    "量能节奏_pace": 0.91,
-    "量价配合": "普涨放量 ×1.15",
+    "量能节奏_pace": 0.96,
+    "量价配合": "普跌放量 ×0.45",
     "基准日成交额_亿": 15000.0
   },
   "methodology": {
@@ -209,7 +210,7 @@
     },
     "volume": {
       "数据源": "新浪两市累计成交额(实时累加)",
-      "时段口径": "当前时点累计成交额 ÷ 该时点预期累计占比（00:24 时点预期占比 100.0%）",
+      "时段口径": "当前时点累计成交额 ÷ 该时点预期累计占比（17:47 时点预期占比 100.0%）",
       "说明": "用盘中时点匹配的累计占比归一化，解决上午被全天阈值压低的问题"
     },
     "sector": {
@@ -236,14 +237,14 @@
   "range_warning": {
     "available": true,
     "index_name": "上证指数",
-    "current": 3624.26,
-    "current_high": 3635.61,
+    "current": 3603.06,
+    "current_high": 3627.82,
     "short": {
       "available": true,
       "window_days": 33,
       "support": 3455.04,
       "resistance": 3701.59,
-      "position_pct": 68.6,
+      "position_pct": 60.0,
       "zone": "mid",
       "signal": "none",
       "chip": "观望",
@@ -258,73 +259,140 @@
       "window_days": 99,
       "support": 3455.04,
       "resistance": 3995.18,
-      "position_pct": 31.3,
+      "position_pct": 27.4,
       "zone": "mid",
       "signal": "none",
       "chip": "观望",
       "signal_text": "指数处于区间中部，方向不明；建议持仓观望，等待向上突破或向下回踩确认。",
       "breakout": false,
       "failed_breakout": false,
-      "vol_ratio": 0.84,
+      "vol_ratio": 0.83,
       "note": "区间基于近99个交易日的高低(下沿3455.04~上沿3995.18)；接近上/下沿±5%触发预警；有效突破需收盘站稳上沿上方1%"
     },
     "summary_signal": "none",
     "summary_chip": "观望",
-    "summary_text": "短线位于区间69%、中线位于区间31%，均未触发预警；市场处震荡格局、方向不明，建议持仓观望，等待向上突破或向下回踩确认。"
+    "summary_text": "短线位于区间60%、中线位于区间27%，均未触发预警；市场处震荡格局、方向不明，建议持仓观望，等待向上突破或向下回踩确认。"
   },
   "limitup": {
     "highest": {
-      "code": "002045",
-      "name": "国光电器",
+      "code": "000573",
+      "name": "粤宏远Ａ",
       "consecutive_days": 4,
-      "chg": 10.03,
-      "price": 14.81
+      "chg": 10.04,
+      "price": 6.14
     },
     "top5": [
       {
-        "code": "002045",
-        "name": "国光电器",
-        "chg": 10.03,
-        "consecutive_days": 4,
-        "price": 14.81
-      },
-      {
         "code": "000573",
         "name": "粤宏远Ａ",
-        "chg": 10.06,
-        "consecutive_days": 3,
-        "price": 5.58
+        "chg": 10.04,
+        "consecutive_days": 4,
+        "price": 6.14
       },
       {
-        "code": "603578",
-        "name": "三星新材",
-        "chg": 10.06,
+        "code": "002547",
+        "name": "*ST春兴",
+        "chg": 10.4,
         "consecutive_days": 3,
-        "price": 9.85
+        "price": 1.38
       },
       {
-        "code": "002583",
-        "name": "海能达",
-        "chg": 10.05,
+        "code": "002501",
+        "name": "*ST利源",
+        "chg": 10.35,
         "consecutive_days": 3,
-        "price": 11.28
+        "price": 0.96
       },
       {
-        "code": "002724",
-        "name": "海洋王",
-        "chg": 10.01,
+        "code": "000796",
+        "name": "凯撒旅业",
+        "chg": 9.95,
         "consecutive_days": 3,
-        "price": 12.75
+        "price": 4.09
+      },
+      {
+        "code": "002482",
+        "name": "广田集团",
+        "chg": 10.31,
+        "consecutive_days": 2,
+        "price": 1.07
       }
     ],
-    "total": 105,
+    "total": 43,
     "calc_note": "连板天数由腾讯日K从最新往回连续涨停计数(阈值:北交所30/双创20/ST5/主板10)；题材与行业需东方财富涨停池(当前限流)暂未补充，故仅输出可验证的连板高度与天数"
   },
+  "sector_fund_top": [
+    {
+      "name": "食品饮料",
+      "zdf": 1.01,
+      "net_inflow_yi": 10.46,
+      "net_inflow_pct": 3.09
+    },
+    {
+      "name": "稀土",
+      "zdf": 2.77,
+      "net_inflow_yi": 9.17,
+      "net_inflow_pct": 11.5
+    },
+    {
+      "name": "白酒Ⅲ",
+      "zdf": 1.69,
+      "net_inflow_yi": 8.82,
+      "net_inflow_pct": 5.77
+    },
+    {
+      "name": "白酒Ⅱ",
+      "zdf": 1.69,
+      "net_inflow_yi": 8.82,
+      "net_inflow_pct": 5.77
+    },
+    {
+      "name": "银行",
+      "zdf": 1.12,
+      "net_inflow_yi": 8.62,
+      "net_inflow_pct": 2.91
+    },
+    {
+      "name": "银行Ⅱ",
+      "zdf": 1.12,
+      "net_inflow_yi": 8.62,
+      "net_inflow_pct": 2.91
+    },
+    {
+      "name": "小金属",
+      "zdf": -0.31,
+      "net_inflow_yi": 8.56,
+      "net_inflow_pct": 4.46
+    },
+    {
+      "name": "汽车零部件",
+      "zdf": -0.38,
+      "net_inflow_yi": 6.39,
+      "net_inflow_pct": 1.06
+    },
+    {
+      "name": "城商行Ⅲ",
+      "zdf": 0.99,
+      "net_inflow_yi": 4.82,
+      "net_inflow_pct": 6.56
+    },
+    {
+      "name": "底盘与发动机系统",
+      "zdf": -0.46,
+      "net_inflow_yi": 4.16,
+      "net_inflow_pct": 1.29
+    }
+  ],
   "temperature_history": [
     {
       "time": "00:24",
       "score": 61.2,
       "position": 80
+    },
+    {
+      "time": "17:47",
+      "score": 28.0,
+      "position": 30
     }
   ]
 }
