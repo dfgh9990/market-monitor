@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-25 16:34",
+  "updated_at": "2026-12-25 17:48",
   "trading": true,
   "caliber": "intraday_realtime",
-  "score": 20.8,
-  "position_pct": 30,
-  "position_label": "偏弱防守",
-  "verdict": "只卖不买",
+  "score": 19.2,
+  "position_pct": 0,
+  "position_label": "极端风险",
+  "verdict": "强制休息",
   "dimensions": {
     "breadth": {
       "score": 0,
@@ -20,8 +20,8 @@
       "label": "极弱"
     },
     "fund": {
-      "score": 62.8,
-      "label": "偏强"
+      "score": 55,
+      "label": "中性"
     },
     "trend": {
       "score": 0,
@@ -196,7 +196,7 @@
   "source": "新浪/腾讯公开接口 (GitHub Actions)",
   "volume_detail": {
     "累计成交额_亿": 12345.7,
-    "当前时点": "16:34",
+    "当前时点": "17:48",
     "预期累计占比": "100.0%",
     "预期累计额_亿": 15000.0,
     "量能节奏_pace": 0.82,
@@ -211,7 +211,7 @@
     },
     "volume": {
       "数据源": "新浪两市累计成交额(实时累加)",
-      "时段口径": "当前时点累计成交额 ÷ 该时点预期累计占比（16:34 时点预期占比 100.0%）",
+      "时段口径": "当前时点累计成交额 ÷ 该时点预期累计占比（17:48 时点预期占比 100.0%）",
       "说明": "用盘中时点匹配的累计占比归一化，解决上午被全天阈值压低的问题"
     },
     "sector": {
@@ -322,73 +322,16 @@
     "total": 30,
     "calc_note": "连板天数由腾讯日K从最新往回连续涨停计数(阈值:北交所30/双创20/ST5/主板10)；题材与行业需东方财富涨停池(当前限流)暂未补充，故仅输出可验证的连板高度与天数"
   },
-  "sector_fund_top": [
-    {
-      "name": "横向通用软件",
-      "zdf": 1.69,
-      "net_inflow_yi": 14.92,
-      "net_inflow_pct": 5.68
-    },
-    {
-      "name": "稀土",
-      "zdf": 5.12,
-      "net_inflow_yi": 11.64,
-      "net_inflow_pct": 12.91
-    },
-    {
-      "name": "软件开发",
-      "zdf": -1.63,
-      "net_inflow_yi": 9.65,
-      "net_inflow_pct": 1.93
-    },
-    {
-      "name": "小金属",
-      "zdf": -0.31,
-      "net_inflow_yi": 9.29,
-      "net_inflow_pct": 5.06
-    },
-    {
-      "name": "电池化学品",
-      "zdf": 1.06,
-      "net_inflow_yi": 5.9,
-      "net_inflow_pct": 4.43
-    },
-    {
-      "name": "非银金融",
-      "zdf": 0.22,
-      "net_inflow_yi": 5.86,
-      "net_inflow_pct": 2.2
-    },
-    {
-      "name": "电池",
-      "zdf": 0.14,
-      "net_inflow_yi": 5.57,
-      "net_inflow_pct": 1.45
-    },
-    {
-      "name": "证券Ⅲ",
-      "zdf": 0.24,
-      "net_inflow_yi": 3.82,
-      "net_inflow_pct": 2.21
-    },
-    {
-      "name": "证券Ⅱ",
-      "zdf": 0.24,
-      "net_inflow_yi": 3.82,
-      "net_inflow_pct": 2.21
-    },
-    {
-      "name": "金融控股",
-      "zdf": 1.26,
-      "net_inflow_yi": 3.09,
-      "net_inflow_pct": 17.9
-    }
-  ],
   "temperature_history": [
     {
       "time": "16:34",
       "score": 20.8,
       "position": 30
+    },
+    {
+      "time": "17:48",
+      "score": 19.2,
+      "position": 0
     }
   ]
 }
